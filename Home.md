@@ -2,8 +2,8 @@
 
 ## 1 Server-Nodes
 ### [1.1 Login-Node](/Kyoril/wow-pp/wiki/1.1-Login-Node)
-### 1.2 Realm-Node
-### 1.3 World-Node
+### [1.2 Realm-Node](/Kyoril/wow-pp/wiki/1.2-Realm-Node)
+### [1.3 World-Node](/Kyoril/wow-pp/wiki/1.3-World-Node)
 
 ## 2 Editor
 
