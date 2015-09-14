@@ -1,0 +1,4 @@
+## Build
+```
+cmake -DWOWPP_BUILD_EDITOR=ON -DWOWPP_BUILD_TOOLS=ON <dir>
+```
