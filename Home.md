@@ -5,6 +5,6 @@
 ### [1.2 Realm-Node](/Kyoril/wow-pp/wiki/1.2-Realm-Node)
 ### [1.3 World-Node](/Kyoril/wow-pp/wiki/1.3-World-Node)
 
-## 2 Editor
+## [2 Editor](/Kyoril/wow-pp/wiki/2-Editor)
 
 ## 3 Extractor
