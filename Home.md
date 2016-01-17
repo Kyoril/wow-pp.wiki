@@ -7,4 +7,4 @@
 
 ## [2 Editor](/Kyoril/wow-pp/wiki/2-Editor)
 
-## 3 Extractor
+## [3 Extractor](/Kyoril/wow-pp/wiki/3-Extractor)
