@@ -4,4 +4,4 @@ Requirements:
 * protobuf compiler
 
 Debian:
-`apt-get install cmake libprotobuf-dev protobuf-compiler`
+`apt-get install cmake libmysqlclient-dev libssl-dev libboost-all-dev libprotobuf-dev protobuf-compiler`
