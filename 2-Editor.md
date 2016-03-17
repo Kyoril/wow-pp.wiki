@@ -13,6 +13,7 @@ nvidia-cg-dev
 libfreetype6-dev
 libxrandr-dev
 libxaw7-dev
+libois-dev
 ```
 
 ## Config & run
