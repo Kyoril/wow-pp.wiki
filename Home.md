@@ -1,4 +1,6 @@
-# WoW++ Dokumentation
+# WoW++ Documentation
+
+On this site, you will find instructions on how to build the software and how to properly configure and run it.
 
 ## 1 Server-Nodes
 ### [1.1 Login-Node](/Kyoril/wow-pp/wiki/1.1-Login-Node)
