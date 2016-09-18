@@ -4,7 +4,6 @@ Debian:
 `apt-get install cmake libmysqlclient-dev libssl-dev libboost-all-dev libprotobuf-dev protobuf-compiler`
 
 **Create directory structure** like this:
-wow-pp
 * build
 * install
  * bin (will be created by `make install`, contains executable & cfg files)
