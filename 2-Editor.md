@@ -6,20 +6,27 @@ cmake -DWOWPP_BUILD_EDITOR=ON -DWOWPP_BUILD_TOOLS=ON <dir>
 ## Get and compile OGRE
 * clone from https://bitbucket.org/sinbad/ogre/ (requries mercurial)
 
-Required Debian packages:
+Required Debian packages to build:
 ```
 mercurial
-nvidia-cg-dev
+libprotobuf-dev
+protobuf-compiler
+mercurial
+libxaw7-dev
 libfreetype6-dev
 libxrandr-dev
-libxaw7-dev
+qtbase5-dev
+qtmultimedia5-dev
+libqt5x11extras5-dev
+nvidia-cg-dev
 ```
 
 ## Config & run
 
-Required Debian packages:
+Required Debian packages to run:
 ```
-libcanberra-gtk-module
+libqt5multimediawidgets5
+libqt53dextras5
 ```
 
 wowpp_editor.cfg
