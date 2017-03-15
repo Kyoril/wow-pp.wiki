@@ -8,10 +8,10 @@ On this site, you will find instructions on how to build the software and how to
 ### [1.3 Using Docker](/Kyoril/wow-pp/wiki/1.3-Docker)
 
 ## 2 Server-Nodes
-### [2.1 Login-Node](/Kyoril/wow-pp/wiki/1.1-Login-Node)
-### [2.2 Realm-Node](/Kyoril/wow-pp/wiki/1.2-Realm-Node)
-### [2.3 World-Node](/Kyoril/wow-pp/wiki/1.3-World-Node)
+### [2.1 Login-Node](/Kyoril/wow-pp/wiki/2.1-Login-Node)
+### [2.2 Realm-Node](/Kyoril/wow-pp/wiki/2.2-Realm-Node)
+### [2.3 World-Node](/Kyoril/wow-pp/wiki/2.3-World-Node)
 
-## [3 Editor](/Kyoril/wow-pp/wiki/2-Editor)
+## [3 Editor](/Kyoril/wow-pp/wiki/3-Editor)
 
-## [4 Extractor](/Kyoril/wow-pp/wiki/3-Extractor)
+## [4 Extractor](/Kyoril/wow-pp/wiki/4-Extractor)
