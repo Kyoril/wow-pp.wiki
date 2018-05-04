@@ -13,7 +13,7 @@ In this section you will find articles for each supported platform and how to bu
 
 In this section you will find articles for each server application which not only contains documentation for the config files, but also how to setup and run these applications and describe, what they are there for.
 
-* [Login Server](/Kyoril/wow-pp/wiki/2.1-Login-Server)
+* [Login Server](/Kyoril/wow-pp/wiki/Login-Server)
 * [Realm Server](/Kyoril/wow-pp/wiki/Realm-Server)
 * [World Node Server](/Kyoril/wow-pp/wiki/2.3-World-Node)
 
