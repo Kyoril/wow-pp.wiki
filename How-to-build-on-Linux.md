@@ -1,6 +1,6 @@
 **Requirements:**
 
-Debian/Ubuntu/Mint:
+## Debian/Ubuntu/Mint
 `apt-get install cmake libmysqlclient-dev libssl1.0-dev libboost-all-dev libprotobuf-dev protobuf-compiler`
 
 **Create directory structure** like this:
