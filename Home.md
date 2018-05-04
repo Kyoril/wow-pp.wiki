@@ -15,7 +15,7 @@ In this section you will find articles for each server application which not onl
 
 * [Login Server](/Kyoril/wow-pp/wiki/Login-Server)
 * [Realm Server](/Kyoril/wow-pp/wiki/Realm-Server)
-* [World Node Server](/Kyoril/wow-pp/wiki/2.3-World-Node)
+* [World Node](/Kyoril/wow-pp/wiki/World-Node)
 
 # Tools
 
