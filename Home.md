@@ -17,6 +17,6 @@ In this section you will find articles for each server application which not onl
 * [2.2 Realm Server](/Kyoril/wow-pp/wiki/2.2-Realm-Node)
 * [2.3 World Node Server](/Kyoril/wow-pp/wiki/2.3-World-Node)
 
-## [3 Editor](/Kyoril/wow-pp/wiki/3-Editor)
+# [Tools](/Kyoril/wow-pp/wiki/3-Editor)
 
 ## [4 Extractor](/Kyoril/wow-pp/wiki/4-Extractor)
