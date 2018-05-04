@@ -17,7 +17,7 @@ In this section you will find articles for each server application which not onl
 * [Realm Server](/Kyoril/wow-pp/wiki/2.2-Realm-Node)
 * [World Node Server](/Kyoril/wow-pp/wiki/2.3-World-Node)
 
-# [Tools]
+# Tools
 
 This section contains the different tools that you can build, and describes what they are there for, how to use them and how to configure them.
 
