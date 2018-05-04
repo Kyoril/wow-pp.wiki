@@ -21,5 +21,5 @@ In this section you will find articles for each server application which not onl
 
 This section contains the different tools that you can build, and describes what they are there for, how to use them and how to configure them.
 
-* [Editor](/Kyoril/wow-pp/wiki/3-Editor)
+* [Editor](/Kyoril/wow-pp/wiki/Editor)
 * [Extractor](/Kyoril/wow-pp/wiki/Extractor)
