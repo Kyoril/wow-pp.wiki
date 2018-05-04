@@ -19,5 +19,3 @@ To **build and install** (copy to install/bin) wow-pp do this:
 `make -j8`
 
 `make install`
-
-If you have problems check the docker files and bash scripts in [wow-pp-setup](https://github.com/Kyoril/wow-pp-setup). They do nearly the same things you want to do on your host system.
