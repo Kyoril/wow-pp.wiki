@@ -6,10 +6,10 @@ On this site, you will find instructions on how to build the software and how to
 ### [1.1 Windows](/Kyoril/wow-pp/wiki/1.1-Windows)
 ### [1.2 Linux](/Kyoril/wow-pp/wiki/1.2-Linux)
 
-## 2 Server-Nodes
-### [2.1 Login-Node](/Kyoril/wow-pp/wiki/2.1-Login-Node)
-### [2.2 Realm-Node](/Kyoril/wow-pp/wiki/2.2-Realm-Node)
-### [2.3 World-Node](/Kyoril/wow-pp/wiki/2.3-World-Node)
+## 2 Server Applications
+### [2.1 Login Server](/Kyoril/wow-pp/wiki/2.1-Login-Node)
+### [2.2 Realm Server](/Kyoril/wow-pp/wiki/2.2-Realm-Node)
+### [2.3 World Node Server](/Kyoril/wow-pp/wiki/2.3-World-Node)
 
 ## [3 Editor](/Kyoril/wow-pp/wiki/3-Editor)
 
