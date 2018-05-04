@@ -7,7 +7,7 @@ On this site, you will find instructions on how to build the software and how to
 In this section you will find articles for each supported platform and how to build WoW++ on these platforms.
 
   * [Windows](/Kyoril/wow-pp/wiki/How-to-build-on-Windows)
-  * [Linux](/Kyoril/wow-pp/wiki/How to build on Linux)
+  * [Linux](/Kyoril/wow-pp/wiki/How-to-build-on-Linux)
 
 # Server Applications
 
