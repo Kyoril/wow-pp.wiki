@@ -13,10 +13,13 @@ In this section you will find articles for each supported platform and how to bu
 
 In this section you will find articles for each server application which not only contains documentation for the config files, but also how to setup and run these applications and describe, what they are there for.
 
-* [2.1 Login Server](/Kyoril/wow-pp/wiki/2.1-Login-Server)
-* [2.2 Realm Server](/Kyoril/wow-pp/wiki/2.2-Realm-Node)
-* [2.3 World Node Server](/Kyoril/wow-pp/wiki/2.3-World-Node)
+* [Login Server](/Kyoril/wow-pp/wiki/2.1-Login-Server)
+* [Realm Server](/Kyoril/wow-pp/wiki/2.2-Realm-Node)
+* [World Node Server](/Kyoril/wow-pp/wiki/2.3-World-Node)
 
-# [Tools](/Kyoril/wow-pp/wiki/3-Editor)
+# [Tools]
 
-## [4 Extractor](/Kyoril/wow-pp/wiki/4-Extractor)
+This section contains the different tools that you can build, and describes what they are there for, how to use them and how to configure them.
+
+* [Editor](/Kyoril/wow-pp/wiki/3-Editor)
+* [Extractor](/Kyoril/wow-pp/wiki/4-Extractor)
