@@ -2,7 +2,7 @@
 * The login servers provides the login mechanism for the World of Warcraft Game Client and can be compared to the realmd service of MaNGOS
 * You have to enter the ip address of the login server in your client's realmlist.wtf file in order to connect
 
-For development, you may use the login server hosted at 85.25.119.181. You can create a new account [here](http://85.25.119.181/signup.php).
+For development, you may use the login server hosted at 85.25.119.181. You can create a new account [here](http://85.25.119.181).
 
 ## Configuration
 When you start the login server for the first time, a sample config file named wowpp_login.cfg is created in the same folder. You then need to adjust it's settings accordingly before you can start the login server again.
